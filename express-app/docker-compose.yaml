@@ -6,6 +6,6 @@ services:
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
     container_name: watchtower
-services:
-  frontend:
-    image: vins67/example-frontend:nginx
+  nodjs:
+    image: vins67/app:latest
+    ports: "8080:8080"
